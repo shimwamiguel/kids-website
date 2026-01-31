@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fun Learning for Kids</title>
+
+  <style>
+    body {
+      font-family: Comic Sans MS, Arial, sans-serif;
+      background-color: #fffbcc;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #ff6600;
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 22px;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 15px 25px;
+      margin: 10px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 15px;
+      width: 80%;
+      max-width: 500px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🎉 Welcome Kids! 🎉</h1>
+  <p>Let’s learn and have fun!</p>
+
+  <div class="card">
+    <h2>🔤 Learn Letters</h2>
+    <button onclick="showLetter()">Click for a Letter</button>
+    <p id="letter"></p>
+  </div>
+
+  <div class="card">
+    <h2>🔢 Learn Numbers</h2>
+    <button onclick="showNumber()">Click for a Number</button>
+    <p id="number"></p>
+  </div>
+
+  <div class="card">
+    <h2>😊 Fun Message</h2>
+    <button onclick="showMessage()">Click Me!</button>
+    <p id="message"></p>
+  </div>
+
+  <script>
+    function showLetter() {
+      const letters = ["A", "B", "C", "D", "E"];
+      const random = letters[Math.floor(Math.random() * letters.length)];
+      document.getElementById("letter").innerText = "Letter: " + random;
+    }
+
+    function showNumber() {
+      const number = Math.floor(Math.random() * 10) + 1;
+      document.getElementById("number").innerText = "Number: " + number;
+    }
+
+    function showMessage() {
+      document.getElementById("message").innerText = "Great job! 🌟 Keep learning!";
+    }
+  </script>
+
+</body>
+</html>
+
